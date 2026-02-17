@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+    
+     stages {
+        stage('pull') {
+            steps {
+                git branch: 'main', url: 'https://github.com/sayali-pinglee/devOps-12-github-mirror-repo.git'
+            }
+        }
+        stage('Build') {
+            steps {
+                echo 'Building..'
+            }
+        }
+         stage('Test') {
+            steps {
+                echo 'Testing..'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying....'
+            }
+        }
+    }
+}
