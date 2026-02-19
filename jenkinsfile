@@ -4,7 +4,7 @@ pipeline {
      stages {
         stage('pull') {
             steps {
-                git branch: 'main', url: 'https://github.com/sayali-pinglee/devOps-12-github-mirror-repo.git'
+                git branch: 'main', url: 'https://github.com/sayali-pinglee/pre-mirror-github.git'
             }
         }
         stage('Build') {
